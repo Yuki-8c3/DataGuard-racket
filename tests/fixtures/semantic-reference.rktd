@@ -1,0 +1,2 @@
+(simulation
+  (timeout 60))

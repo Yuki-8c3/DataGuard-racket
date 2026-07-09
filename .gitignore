@@ -1,0 +1,8 @@
+compiled/
+*.zo
+*.dep
+*.bak
+*.tmp
+*~
+.DS_Store
+Thumbs.db

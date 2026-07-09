@@ -1,0 +1,10 @@
+=== DatumGuard configuration report ===
+config: examples/sample-config.rktd
+mode: validate
+--- diagnostics ---
+--- merged config ---
+model.version = v1.2
+model.runtime = torch
+simulation.scenario-set = city
+simulation.timeout = 3600
+simulation.retry = 3
